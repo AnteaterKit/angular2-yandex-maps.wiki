@@ -16,7 +16,7 @@ dragEnd
 
 Пример
 
-<ya-map [latitude]="lt" [longitude]="lg" >
+`<ya-map [latitude]="lt" [longitude]="lg" >
                 <ya-marker  
                 [latitude]="m.lat"
                 [longitude]="m.lng"
@@ -30,4 +30,4 @@ dragEnd
                  >
                 </ya-marker>
 </ya-map>
- 
+ `
