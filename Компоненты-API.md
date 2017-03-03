@@ -1,3 +1,3 @@
-[ya-map](aaa)
-[ya-marker](ss)
-[ya-claster](asa)
+* [ya-map](aaa) - карта
+* [ya-marker](ss) - метка
+* [ya-claster](asa) - кластер
